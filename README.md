@@ -8,9 +8,9 @@ Daily practice of Python, async programming, FastAPI, PostgreSQL, Redis, testing
 
 ## 📊 Status
 
-![Last Commit](https://shields.io)
-![Repo Size](https://shields.io)
-![Python](https://shields.io)
+![Last Commit](https://img.shields.io/github/last-commit/zen-dix/python-roadmap)
+![Repo Size](https://img.shields.io/github/repo-size/zen-dix/python-roadmap)
+![Python](https://img.shields.io/badge/python-3.12-blue)
 
 > Full 115-day roadmap → [docs/Days new.md](./docs/Days%20new.md)
 
